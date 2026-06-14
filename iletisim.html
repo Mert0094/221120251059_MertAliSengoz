@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yataş | İletişim</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+    <div class="ust-uyari">
+        Bu site Web Tasarım dersi kapsamında yapılmıştır ve sitedeki bilgilerin geçerliliği yoktur.
+    </div>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">YATAŞ</div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="hakkimizda.html">Hakkımızda</a>
+                <a href="urunler.html">Ürünler</a>
+                <a href="kurumsal.html">Kurumsal</a>
+                <a href="iletisim.html" class="active">İletişim</a>
+            </nav>
+            <button class="hamburger" id="hamburger">☰</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="contact-section">
+            <h2>Bizimle İletişime Geçin</h2>
+            <p>Sorularınız ve önerileriniz için aşağıdaki formu doldurarak bize ulaşabilirsiniz.</p>
+            
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Ad Soyad:</label>
+                    <input type="text" id="name" name="name" placeholder="Lütfen adınızı ve soyadınızı giriniz">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-posta Adresi:</label>
+                    <input type="email" id="email" name="email" placeholder="ornek@eposta.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Mesajınız:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Mesajınızı buraya yazınız..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Gönder</button>
+            </form>
+            <div id="formResponse" class="form-response"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Yataş Proje Ödevi - Mert Ali Şengöz. Tüm hakları saklıdır.</p>
+    </footer>
+
+     <script src="js/script.js"></script>
+</body>
+</html>
